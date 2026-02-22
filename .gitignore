@@ -1,0 +1,8 @@
+config/coredns
+config/peer*
+config/server
+config/wg_confs
+config/.donoteditthisfile
+.env
+
+adguard-cli/*
